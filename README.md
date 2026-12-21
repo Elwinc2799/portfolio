@@ -118,7 +118,7 @@ Five content types in Sanity Studio:
 Hash-based navigation (#hero, #work, #skills, #experience, #about, #contact)
 
 ### Core Sections
-1. **Hero** — Name with signature orange "o", quick stats, Resume download, CTA
+1. **Hero** — Name with signature orange "o", quick stats, CTA
 2. **Work** — Featured projects (ClickBites, AMD Data Platform, AMD Infrastructure)
 3. **Skills** — Technical skills with proficiency levels
 4. **Experience** — Work history timeline
