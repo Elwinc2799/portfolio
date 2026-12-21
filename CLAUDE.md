@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 # gstack
 
-Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
+For web browsing, follow the global browser rule in `~/.claude/CLAUDE.md` (Edge Main profile via the Claude extension). gstack `/browse` (headless) is fine for testing this site locally.
 
 Available gstack skills:
 - `/office-hours` - Office hours / Q&A session
@@ -20,7 +20,7 @@ Available gstack skills:
 - `/land-and-deploy` - Land and deploy changes
 - `/canary` - Canary deployment
 - `/benchmark` - Benchmarking
-- `/browse` - Web browsing (use this for ALL web browsing)
+- `/browse` - Headless browsing for local testing
 - `/connect-chrome` - Connect to Chrome browser
 - `/qa` - QA testing
 - `/qa-only` - QA only (no implementation)
