@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Removed
+- AskMe AI widget, its `/api/ask` route and the `@anthropic-ai/sdk` dependency. A small Hero test replaces the widget's tests
+
 ## [0.1.0.0] - 2026-04-06
 
 ### Added
