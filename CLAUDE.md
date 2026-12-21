@@ -63,7 +63,7 @@ bunx vitest run        # Run all tests once
 bunx vitest            # Watch mode
 ```
 
-Tests live in `__tests__/`. Current coverage: `AskMe` component (5 tests — streaming, rate limit, chip interaction, hide-after-ask).
+Tests live in `__tests__/`. Current coverage: `Hero` component (2 tests — name and main links, no AI question box).
 
 Add tests for new components in `__tests__/<ComponentName>.test.tsx`. Use `happy-dom` (not jsdom) as the environment — jsdom has ESM/CJS conflicts with this project's dependency tree.
 
