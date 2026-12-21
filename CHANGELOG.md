@@ -4,8 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Fixed
+- Contact form now shows an error when Resend rejects the email. Before, it said the message was sent
+
 ### Removed
 - AskMe AI widget, its `/api/ask` route and the `@anthropic-ai/sdk` dependency. A small Hero test replaces the widget's tests
+- Resume button on the Hero. It led to a 404 because the PDF is kept out of the repo
 
 ## [0.1.0.0] - 2026-04-06
 

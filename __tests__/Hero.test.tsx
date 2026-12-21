@@ -20,6 +20,11 @@ describe("Hero", () => {
         );
     });
 
+    it("has no resume link, because the PDF is not in the repo", () => {
+        render(<Hero pageInfo={pageInfo} projects={[]} />);
+        expect(screen.queryByRole("link", { name: /Resume/ })).not.toBeInTheDocument();
+    });
+
     it("has no AI question box", () => {
         render(<Hero pageInfo={pageInfo} projects={[]} />);
         expect(screen.queryByPlaceholderText(/Ask me anything/)).not.toBeInTheDocument();

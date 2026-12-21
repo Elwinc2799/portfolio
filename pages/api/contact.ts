@@ -20,7 +20,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     }
 
     try {
-        await resend.emails.send({
+        const { error } = await resend.emails.send({
             from: "Portfolio Contact <onboarding@resend.dev>", // Update with your verified domain
             to: process.env.CONTACT_EMAIL || "elwinczh@gmail.com",
             replyTo: email,
@@ -33,6 +33,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
                 <p>${message.replace(/\n/g, "<br>")}</p>
             `,
         });
+        // Resend returns API errors instead of throwing them
+        if (error) throw error;
 
         return res.status(200).json({ ok: true });
     } catch (error) {
